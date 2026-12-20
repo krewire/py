@@ -29,7 +29,7 @@ class KrewirePyTests(unittest.TestCase):
             safe_path("/tmp/ws", "../etc/passwd")
         with self.assertRaises(KrewireError):
             safe_url("http://127.0.0.1:8080")
-        self.assertEqual(safe_url("https://go.krewire.com/core/errors"), "https://go.krewire.com/core/errors")
+        self.assertEqual(safe_url("https://pkg.krewire.com/core/errors"), "https://pkg.krewire.com/core/errors")
 
 
 if __name__ == "__main__":
