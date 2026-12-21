@@ -27,4 +27,4 @@ python3 -m unittest discover -s tests
 
 - [docs/index.md](docs/index.md) — Documentation hub
 - [docs/getting-started.md](docs/getting-started.md) — Quick start
-- [docs/modules.md](docs/modules.md) — Module reference
+- [docs/modules/index.md](docs/modules/index.md) — Module reference
