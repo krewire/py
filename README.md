@@ -12,6 +12,8 @@
 | `krewire.log` | `krewire/log.py` | Structured logging |
 | `krewire.security` | `krewire/security.py` | Path traversal and URL security guards |
 | `krewire.validation` | `krewire/validation.py` | Field and range validation utilities |
+| `krewire.web` | `krewire/web.py` | Typed JSON HTTP client with SSRF protection |
+| `krewire.mcp` | `krewire/mcp.py` | JSON-RPC 2.0 MCP client |
 
 ## Installation
 
