@@ -1,0 +1,16 @@
+# Krewire Python Libraries (llms.txt)
+
+> Layer 5 Krewire Libraries: zero-dependency Python `>= 3.11` package (`krewire`, `dependencies = []`, MIT).
+
+## Modules
+- `krewire.config` (`krewire/config.py`): recursive `expand_config_secrets`
+- `krewire.errors` (`krewire/errors.py`): `ErrorCode`, `KrewireError`
+- `krewire.env` (`krewire/env.py`): `get_env`, `require_env`, `resolve_secret_refs`
+- `krewire.log` (`krewire/log.py`): leveled structured JSON `Logger`
+- `krewire.security` (`krewire/security.py`): `safe_path`, `safe_url`
+- `krewire.validation` (`krewire/validation.py`): `require_non_empty`, `min_length`, `max_length`, `email`, `in_range`
+- `krewire.web` (`krewire/web.py`): `HttpClient` with `safe_url` SSRF checks
+- `krewire.mcp` (`krewire/mcp.py`): `McpClient` (JSON-RPC 2.0)
+
+## Commands
+- `python3 -m unittest discover -s tests`
