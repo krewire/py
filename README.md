@@ -6,10 +6,12 @@
 
 | Module | File | Purpose |
 |---|---|---|
+| `krewire.config` | `krewire/config.py` | Recursive `${env:NAME}` configuration secret expansion |
 | `krewire.errors` | `krewire/errors.py` | Structured error types |
 | `krewire.env` | `krewire/env.py` | Environment parsing and `${env:NAME}` resolution |
 | `krewire.log` | `krewire/log.py` | Structured logging |
 | `krewire.security` | `krewire/security.py` | Path traversal and URL security guards |
+| `krewire.validation` | `krewire/validation.py` | Field and range validation utilities |
 
 ## Installation
 
