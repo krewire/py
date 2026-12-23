@@ -1,12 +1,12 @@
 # Python Module Reference
 
-Package root: `krewire/` (`pyproject.toml`, `dependencies = []`).
+Package root: `core/` (`pyproject.toml`, `dependencies = []`).
 
-- [`krewire.config`](config.md)
-- [`krewire.errors`](errors.md)
-- [`krewire.env`](env.md)
-- [`krewire.log`](log.md)
-- [`krewire.mcp`](mcp.md)
-- [`krewire.security`](security.md)
-- [`krewire.validation`](validation.md)
-- [`krewire.web`](web.md)
+- [`core.config`](config.md)
+- [`core.errors`](errors.md)
+- [`core.env`](env.md)
+- [`core.log`](log.md)
+- [`core.mcp`](mcp.md)
+- [`core.security`](security.md)
+- [`core.validation`](validation.md)
+- [`core.web`](web.md)

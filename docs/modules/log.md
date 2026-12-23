@@ -1,5 +1,5 @@
-# `krewire.log`
+# `core.log`
 
-File: `krewire/log.py`
+File: `core/log.py`
 
 Structured logger for Python.

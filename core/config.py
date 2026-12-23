@@ -3,7 +3,7 @@
 from collections.abc import Mapping
 from typing import Any
 
-from krewire.env import resolve_secret_refs
+from core.env import resolve_secret_refs
 
 
 def expand_config_secrets(value: Any, source: Mapping[str, str] | None = None) -> Any:

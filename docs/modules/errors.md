@@ -1,5 +1,5 @@
-# `krewire.errors`
+# `core.errors`
 
-File: `krewire/errors.py`
+File: `core/errors.py`
 
 Structured error types for Python.

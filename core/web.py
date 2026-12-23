@@ -6,8 +6,8 @@ import urllib.request
 from collections.abc import Mapping
 from typing import Any
 
-from krewire.errors import ErrorCode, KrewireError
-from krewire.security import safe_url
+from core.errors import ErrorCode, KrewireError
+from core.security import safe_url
 
 
 class HttpClient:

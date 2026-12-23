@@ -4,7 +4,7 @@ import os
 import re
 from collections.abc import Mapping
 
-from krewire.errors import ErrorCode, KrewireError
+from core.errors import ErrorCode, KrewireError
 
 _ENV_REF = re.compile(r"\$\{env:([A-Za-z_][A-Za-z0-9_]*)\}")
 

@@ -4,7 +4,7 @@ import ipaddress
 from pathlib import Path
 from urllib.parse import urlparse
 
-from krewire.errors import ErrorCode, KrewireError
+from core.errors import ErrorCode, KrewireError
 
 _PRIVATE_HOSTS = {"localhost", "127.0.0.1", "::1", "0.0.0.0", "169.254.169.254"}
 

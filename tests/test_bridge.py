@@ -1,6 +1,6 @@
 import unittest
 
-from krewire.bridge import error_envelope, extract_bearer_token, read_bridge_context
+from core.bridge import error_envelope, extract_bearer_token, read_bridge_context
 
 
 class BridgeTest(unittest.TestCase):

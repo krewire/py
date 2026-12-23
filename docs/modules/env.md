@@ -1,5 +1,5 @@
-# `krewire.env`
+# `core.env`
 
-File: `krewire/env.py`
+File: `core/env.py`
 
 Environment helpers and `${env:NAME}` secret reference expansion.

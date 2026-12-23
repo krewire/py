@@ -1,13 +1,13 @@
 import unittest
 
-from krewire.config import expand_config_secrets
-from krewire.env import require_env, resolve_secret_refs
-from krewire.errors import ErrorCode, KrewireError
-from krewire.log import Logger
-from krewire.mcp import McpClient
-from krewire.security import safe_path, safe_url
-from krewire.validation import email, in_range, max_length, min_length, require_non_empty
-from krewire.web import HttpClient
+from core.config import expand_config_secrets
+from core.env import require_env, resolve_secret_refs
+from core.errors import ErrorCode, KrewireError
+from core.log import Logger
+from core.mcp import McpClient
+from core.security import safe_path, safe_url
+from core.validation import email, in_range, max_length, min_length, require_non_empty
+from core.web import HttpClient
 
 
 class KrewirePyTests(unittest.TestCase):

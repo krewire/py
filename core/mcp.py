@@ -3,8 +3,8 @@
 from collections.abc import Mapping
 from typing import Any
 
-from krewire.errors import ErrorCode, KrewireError
-from krewire.web import HttpClient
+from core.errors import ErrorCode, KrewireError
+from core.web import HttpClient
 
 
 class McpClient:

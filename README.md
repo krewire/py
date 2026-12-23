@@ -6,14 +6,14 @@
 
 | Module | File | Purpose |
 |---|---|---|
-| `krewire.config` | `krewire/config.py` | Recursive `${env:NAME}` configuration secret expansion |
-| `krewire.errors` | `krewire/errors.py` | Structured error types |
-| `krewire.env` | `krewire/env.py` | Environment parsing and `${env:NAME}` resolution |
-| `krewire.log` | `krewire/log.py` | Structured logging |
-| `krewire.security` | `krewire/security.py` | Path traversal and URL security guards |
-| `krewire.validation` | `krewire/validation.py` | Field and range validation utilities |
-| `krewire.web` | `krewire/web.py` | Typed JSON HTTP client with SSRF protection |
-| `krewire.mcp` | `krewire/mcp.py` | JSON-RPC 2.0 MCP client |
+| `core.config` | `core/config.py` | Recursive `${env:NAME}` configuration secret expansion |
+| `core.errors` | `core/errors.py` | Structured error types |
+| `core.env` | `core/env.py` | Environment parsing and `${env:NAME}` resolution |
+| `core.log` | `core/log.py` | Structured logging |
+| `core.security` | `core/security.py` | Path traversal and URL security guards |
+| `core.validation` | `core/validation.py` | Field and range validation utilities |
+| `core.web` | `core/web.py` | Typed JSON HTTP client with SSRF protection |
+| `core.mcp` | `core/mcp.py` | JSON-RPC 2.0 MCP client |
 
 ## Installation
 

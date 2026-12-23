@@ -1,6 +1,6 @@
 """Zero-dependency field validation utilities."""
 
-from krewire.errors import ErrorCode, KrewireError
+from core.errors import ErrorCode, KrewireError
 
 
 def require_non_empty(field: str, value: str) -> str:
