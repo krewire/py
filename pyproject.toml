@@ -11,5 +11,6 @@ requires-python = ">=3.11"
 license = { text = "MIT" }
 dependencies = []
 
-[tool.setuptools.packages.find]
-include = ["core*"]
+[tool.setuptools]
+packages = ["krewire.core", "krewire.web", "krewire.ai"]
+package-dir = { "krewire.core" = "core", "krewire.web" = "web", "krewire.ai" = "ai" }
