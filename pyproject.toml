@@ -12,5 +12,5 @@ license = { text = "MIT" }
 dependencies = []
 
 [tool.setuptools]
-packages = ["krewire.core", "krewire.web", "krewire.ai"]
-package-dir = { "krewire.core" = "core", "krewire.web" = "web", "krewire.ai" = "ai" }
+packages = ["krewire.ai", "krewire.app", "krewire.async", "krewire.cache", "krewire.config", "krewire.core", "krewire.data", "krewire.infra", "krewire.mcp", "krewire.messaging", "krewire.observability", "krewire.runtime", "krewire.security", "krewire.testing", "krewire.tui", "krewire.ui", "krewire.util", "krewire.web"]
+package-dir = { "krewire.ai" = "ai", "krewire.app" = "app", "krewire.async" = "async", "krewire.cache" = "cache", "krewire.config" = "config", "krewire.core" = "core", "krewire.data" = "data", "krewire.infra" = "infra", "krewire.mcp" = "mcp", "krewire.messaging" = "messaging", "krewire.observability" = "observability", "krewire.runtime" = "runtime", "krewire.security" = "security", "krewire.testing" = "testing", "krewire.tui" = "tui", "krewire.ui" = "ui", "krewire.util" = "util", "krewire.web" = "web" }
